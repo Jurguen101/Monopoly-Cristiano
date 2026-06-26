@@ -29,7 +29,7 @@ Al estar construido con la librería estándar de Python (`tkinter`), **no neces
 
 1. **Clona el repositorio:**
 
-        git clone https://github.com/tu-usuario/monopolio-cristiano.git
+        git clone https://github.com/Jurguen101/monopolio-cristiano.git
 
 2. **Navega al directorio del proyecto:**
 
@@ -69,7 +69,7 @@ Since this is built with Python's standard GUI library (`tkinter`), **no externa
 
 1. **Clone the repository:**
 
-        git clone https://github.com/your-username/monopolio-cristiano.git
+        git clone https://github.com/Jurguen101/monopolio-cristiano.git
 
 2. **Navigate to the project directory:**
 
