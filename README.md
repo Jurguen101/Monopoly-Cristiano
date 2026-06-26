@@ -42,6 +42,8 @@ Al estar construido con la librería estándar de Python (`tkinter`), **no neces
 ### 👨‍💻 Autor
 **Jurguen Adriel Delgadillo Jarquín**
 
+<img width="826" height="559" alt="Sin título" src="https://github.com/user-attachments/assets/afee99ef-32b7-4632-a24d-012ee46ac7c7" />
+
 ---
 
 ## 🇬🇧 English
@@ -81,3 +83,5 @@ Since this is built with Python's standard GUI library (`tkinter`), **no externa
 
 ### 👨‍💻 Author
 **Jurguen Adriel Delgadillo Jarquín**
+
+<img width="826" height="559" alt="Sin título" src="https://github.com/user-attachments/assets/5db2d614-0617-41fc-93d4-5d6252923bbf" />
