@@ -28,12 +28,56 @@ Un juego de mesa digital basado en el clásico Monopoly, pero con una temática 
 Al estar construido con la librería estándar de Python (`tkinter`), **no necesitas instalar dependencias externas**.
 
 1. **Clona el repositorio:**
-   ```bash
-   git clone [https://github.com/Jurguen101/monopolio-cristiano.git](https://github.com/Jurguen101/monopolio-cristiano.git)
 
-Navega al directorio del proyecto:
-cd monopolio-cristiano
-Ejecuta el juego:
-python monopoly_cristiano.py
-👨‍💻 Autor
-Jurguen Adriel Delgadillo Jarquín
+        git clone https://github.com/tu-usuario/monopolio-cristiano.git
+
+2. **Navega al directorio del proyecto:**
+
+        cd monopolio-cristiano
+
+3. **Ejecuta el juego:**
+
+        python monopoly_cristiano.py
+
+### 👨‍💻 Autor
+**Jurguen Adriel Delgadillo Jarquín**
+
+---
+
+## 🇬🇧 English
+
+A digital board game based on the classic Monopoly, but with a Christian theme. Built entirely in Python using the standard `tkinter` library. Perfect for group play, large screen projections, and testing biblical knowledge with a built-in timer.
+
+### ✨ Main Features
+* **Multiplayer:** Supports from 2 up to 20 simultaneous players.
+* **Biblical Questions with Timer:** Interactive tiles with biblical questions and a customizable countdown. Once the time is up, it automatically reveals the answer and its respective Bible verse.
+* **"Exact Bounce" Mechanic:** To win, a player must roll the exact number required to land on the Finish tile. Rolling higher will cause the player's token to bounce backward.
+* **Action & Elimination Tiles:** Special tiles to move forward, move backward, or instantly lose the game.
+* **Board Memory:** If a question has already been answered, the tile locks safely for future turns to prevent repetitions.
+* **Adjusted Impossible Tile:** The tile right before the Finish line automatically rolls 1 die to prevent an infinite loop.
+* **Animations:** Animated dice rolling and step-by-step token movement.
+* **Responsive Fullscreen:** The board dynamically scales to fit any screen resolution.
+
+### ⌨️ Quick Controls (Keyboard Shortcuts)
+* `Spacebar` or `Enter`: Roll the dice or proceed to the next turn (close pop-ups).
+* `F11`: Enter or toggle Fullscreen mode.
+* `Esc`: Exit Fullscreen mode or quickly close cards.
+
+### 🚀 Installation and Execution
+
+Since this is built with Python's standard GUI library (`tkinter`), **no external dependencies are required**.
+
+1. **Clone the repository:**
+
+        git clone https://github.com/your-username/monopolio-cristiano.git
+
+2. **Navigate to the project directory:**
+
+        cd monopolio-cristiano
+
+3. **Run the game:**
+
+        python monopoly_cristiano.py
+
+### 👨‍💻 Author
+**Jurguen Adriel Delgadillo Jarquín**
